@@ -1,0 +1,66 @@
+<%-include('../layouts/header') %>
+
+<style>
+    body{
+        background-color: lightgreen;
+    }
+
+    .main-div{
+        width: 500px;;
+        background-color: white;
+        margin:100px auto;
+        padding:20px;
+        border-radius: 25px;
+    }
+
+    .main-div h1{
+        text-align: center;
+    }
+    .main-div h4{
+        text-align: center;
+    }
+    .btn-cls{
+        text-align: center;
+        font-size: 25px;
+        margin-top: -30px;
+    }
+
+    .btn-cls button{
+        font-size: large;
+        border-radius: 20px;
+    }
+</style>
+
+
+<div class="main-div" >
+    <h1> WELCOME <%= user.name %></h1>
+
+    <div  class="child-div">
+
+<% if(user.isAdmin==0){%>
+  <h4> You are not an admin</h4>
+<%}else{%>
+    <h4> You are an Admin now <h4/>
+<%} %>
+
+    </div>
+
+</div>
+<div class="btn-cls" >
+
+    <button    onclick="btnClicked()">Logout</button>
+</div>
+
+
+
+
+
+
+<%-include('../layouts/footer') %>
+
+<script>
+    const btnClicked =()=>{
+        window.location.href='/logout'
+        alert('Confirm to logout')
+    }
+</script>

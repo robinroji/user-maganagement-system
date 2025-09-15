@@ -1,0 +1,67 @@
+<%-include('../layouts/header') %>
+
+<style>
+
+body{
+    background-color:gray ;
+}
+
+
+    .secondary-div{
+        background-color: white;
+        margin:100px auto ;
+        padding: 50px;
+        border-radius: 10px;
+        width:350px    ;
+        display: flex; 
+    }
+
+    h2{
+        font-size: xx-large;
+        font-style: italic;
+    }
+
+    .button-div{
+        align-items: center;
+        position: center;
+        padding-left: 100px;
+    }
+
+    .main-div{
+        display: flex;
+    }
+</style>
+
+
+<% if(message){%>
+<%= message %>
+<%} %>
+
+<div class="main-div">
+    <div class="secondary-div" >
+
+<form action="/login" method="post" >
+    <h2> Login </h2>
+    <label for="email">Email</label>
+    <input type="email" name="email" placeholder="enter your email" required /> 
+    <br><br>
+    <label for="password">Password</label>
+    <input type="password" name="password" placeholder="enter the password" required/>
+    <br><br>
+    <div class="button-div">
+        <button type="submit"  onclick="clicked()">Submit</button>
+    </div>
+    
+</form>
+
+    </div>
+
+</div>
+
+<%-include('../layouts/footer') %>
+
+<script>
+    function clicked(){
+        console.log('user clicked the login button ')
+    }
+</script>

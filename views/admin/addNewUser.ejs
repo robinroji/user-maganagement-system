@@ -1,0 +1,27 @@
+<%-include('../layouts/header') %>
+
+<h1>Add new Users</h1>
+<% if(message){%>
+<%= message %>
+<%} %>
+
+
+
+<form action="/admin/new-user"  method="post">
+
+    <label for="name">Name</label>
+    <input type="text" placeholder="enter the name" name="name" required />
+    <br><br>
+
+    <label for="email"> Email</label>
+    <input type="email" placeholder="enter the email" name="email" required />
+    <br><br>
+
+    <label for="password" >Password</label>
+    <input type="password" placeholder="type password" name="password" />
+    <br><br>
+
+    <button type="submit" >Add</button>
+
+</form>
+<%-include('../layouts/footer') %>

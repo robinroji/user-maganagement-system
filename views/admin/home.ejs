@@ -1,0 +1,46 @@
+<%-include('../layouts/header') %>
+
+<style>
+    body{
+        background-color: burlywood;
+    }
+
+    .texts{
+        text-align: center;
+    }
+
+    .main-div{
+        display: flex;
+        justify-content: space-between;
+    }
+
+    button{
+        height: 50px;
+    }
+</style>
+<div class="main-div" >
+<a href="/admin/dashbord" >Dashboard</a>
+<div class="texts">
+<h2> WELCOME to the  admin Page</h2>
+<h3>
+<%=user.name %>
+</div>
+
+
+</h3>
+
+<button onclick="logoutbtn()" >logOut</button>
+
+
+
+
+</div>
+
+<%-include('../layouts/footer') %>
+
+
+<script>
+    function logoutbtn(){
+        window.location.href='/admin/logout'
+    }
+</script>
